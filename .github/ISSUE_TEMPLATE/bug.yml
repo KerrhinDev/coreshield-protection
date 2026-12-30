@@ -1,0 +1,15 @@
+name: Something is broken
+description: The game or the server crashed, or the mod does something it should not
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: "What happened?", description: "What were you doing, and what did you expect instead? English or Italian are both fine."}
+    validations: {required: true}
+  - type: input
+    id: versions
+    attributes: {label: Versions, description: "Coreshield Protection, Fabric or NeoForge", placeholder: "1.0.0 / NeoForge 21.1.197"}
+    validations: {required: true}
+  - type: textarea
+    id: log
+    attributes: {label: Crash report or log, description: Drag in the newest file from the crash-reports folder}
